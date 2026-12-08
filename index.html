@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZiZi is my name</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #f7f5ef;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+header {
+    padding: 30px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+nav a {
+    color: #222;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.hero {
+    padding: 100px 6%;
+}
+h1 {
+    font-size: clamp(50px, 12vw, 180px);
+    letter-spacing: -0.07em;
+    line-height: 0.95;
+    margin: 0;
+}
+.hero p {
+    font-size: 18px;
+    margin-top: 35px;
+}
+section {
+    padding: 50px 6%;
+}
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+}
+.placeholder {
+    aspect-ratio: 4 / 5;
+    background: #e7e3da;
+    display: grid;
+    place-items: center;
+    color: #777;
+}
+footer {
+    padding: 40px 6%;
+    border-top: 1px solid #ccc;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <strong>ZiZi is my name.</strong>
+    <nav>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>ZiZi is<br>my name.</h1>
+    <p>Textiles · Art · Objects · Stories</p>
+</div>
+
+<section id="work">
+    <h2>Selected Works</h2>
+    <div class="projects">
+        <article>
+            <div class="placeholder">Image coming soon</div>
+            <h3>Collecting and Healing</h3>
+            <p>Textiles & Soft Sculpture</p>
+        </article>
+        <article>
+            <div class="placeholder">Image coming soon</div>
+            <h3>Through the Window</h3>
+            <p>Photography & Memory</p>
+        </article>
+        <article>
+            <div class="placeholder">Image coming soon</div>
+            <h3>Other Stories</h3>
+            <p>Material Explorations</p>
+        </article>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About me</h2>
+    <p>Hello, I am ZiZi.</p>
+    <p>I explore memories, emotions and everyday life through textiles, objects and storytelling.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Contact details coming soon.</p>
+</section>
+
+<footer>
+    © 2026 ZiZi is my name.
+</footer>
+
+</body>
+</html>
